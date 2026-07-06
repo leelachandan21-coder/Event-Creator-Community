@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Grand Diva International",
+    "slug": "grand-diva-international",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#880E4F"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.granddiva.international"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#880E4F"
+      },
+      "package": "com.granddiva.international",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.VIBRATE",
+        "android.permission.INTERNET"
+      ]
+    },
+    "plugins": [
+      ["expo-camera", {
+        "cameraPermission": "Allow Grand Diva to access your camera to scan QR tickets."
+      }]
+    ]
+  }
+}
